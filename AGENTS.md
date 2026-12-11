@@ -23,3 +23,6 @@ Ao fim de **cada iteração de trabalho**, inclusive bloqueada, atualize HANDOFF
 
 ## Proveniência
 Modelo completo template-ai-ready v1.0.0; adaptar apenas informações específicas do projeto. Sem stack, licença, publicação ou workflow presumidos.
+
+## CI público primeiro
+Preferir runners padrão hospedados pelo GitHub no repositório público do próprio produto para testes, simulações e builds não restritos. Reservar CI privado para operações e dados que exijam isolamento. Verificar orçamento, visibilidade, runner, custo de armazenamento, gatilhos, timeout e concorrência; não habilitar cobrança nem reduzir gates. Nunca alterar visibilidade para economizar nem usar CI público para processamento alheio ao projeto. Não expor dados restritos em logs, caches, artefatos, releases ou histórico público. Dados restritos em runners públicos exigem direitos/licença, revisão de segurança, transporte autenticado de privilégio mínimo e validação prévia com dados sintéticos; caso contrário manter processamento restrito em ambiente autorizado. Não criar credenciais ou modificar permissões sem autorização específica. Documentar decisões e medir consumo privado real.

@@ -1,5 +1,8 @@
 # Handoff
 
+## Checkpoint de governança — 2026-12-11
+Política de CI público primeiro aprovada e registrada no AGENTS.md. Base 29a12c469af00d07863761d22d86fbc504d60e24. Documentação apenas, sem execução de CI. Preservar isolamento e gates. Próximo: revisão da PR.
+
 ## Estado inicial
 Template v1.0.0, documentação de governança inicial. Nenhum produto implementado, stack selecionada ou teste executado. Sem trabalho em andamento.
 
